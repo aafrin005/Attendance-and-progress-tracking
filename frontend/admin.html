@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSSS/style.css">
+  <!-- <style>
+    body {
+      background: linear-gradient(120deg, #fbc2eb, #a6c1ee, #a18cd1);
+      background-size: 300% 300%;
+      animation: gradientMove 10s ease infinite;
+      font-family: "Poppins", sans-serif;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .card { border: none; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .navbar { background: rgba(255,255,255,0.3); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  </style> -->
+</head>
+<body>
+  <nav class="navbar navbar-light mb-3 rounded p-3">
+    <h4><i class="fas fa-user-shield"></i> Admin Dashboard</h4>
+    <button class="btn btn-sm btn-outline-dark" onclick="logout()">Logout</button>
+  </nav>
+
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5><i class="fas fa-users text-primary"></i> Manage Users</h5>
+          <p>UI to add/edit user accounts.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5><i class="fas fa-upload text-success"></i> Upload / Edit Timetable</h5>
+          <p>Upload CSV or edit data manually (UI only).</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5><i class="fas fa-chart-line text-danger"></i> Attendance Overview</h5>
+          <p>Overall attendance: <strong>90%</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function logout() {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
